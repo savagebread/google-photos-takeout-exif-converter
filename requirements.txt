@@ -1,0 +1,13 @@
+# exif-updater dependencies
+#
+# System packages (install via your package manager):
+#   exiv2          — Read EXIF DateTimeOriginal/DateTimeDigitized tags
+#
+# Python packages (none required — uses only stdlib):
+#   Python 3.8+    — Already included in most modern systems
+#
+# Installation examples:
+#   Debian/Ubuntu: sudo apt install exiv2
+#   Fedora:        sudo dnf install exiv2
+#   macOS:         brew install exiv2
+#   Arch Linux:    sudo pacman -S exiv2
